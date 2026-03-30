@@ -1,0 +1,8 @@
+{
+  "name": "Bojxona Eksperti - TIFTN Aniqlagich",
+  "description": "Tovar rasmi va tavsifi orqali TIFTN kodini aniqlash hamda O'zbekiston bojxona to'lovlarini hisoblash ilovasi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
